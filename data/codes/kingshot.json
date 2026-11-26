@@ -38,5 +38,13 @@
     "startsAt": "2026-11-21T18:09:48.777Z",
     "expiresAt": "2026-11-25T23:59:00.000Z",
     "source": "Official Discord (gift codes)"
+  },
+  {
+    "code": "GOBBLE",
+    "reward": null,
+    "requirements": null,
+    "startsAt": "2026-11-26T17:01:03.047Z",
+    "expiresAt": "2026-11-30T23:59:00.000Z",
+    "source": "Official Discord (gift codes)"
   }
 ]

@@ -54,5 +54,13 @@
     "startsAt": "2026-11-25T16:06:23.392Z",
     "expiresAt": "2026-12-01T10:00:00.000Z",
     "source": "Official Discord (#promo-codes)"
+  },
+  {
+    "code": "FREEMAN",
+    "reward": null,
+    "requirements": null,
+    "startsAt": "2026-11-26T10:05:56.087Z",
+    "expiresAt": "2026-12-03T09:00:00.000Z",
+    "source": "Official Discord (#promo-codes)"
   }
 ]
