@@ -46,5 +46,13 @@
     "startsAt": "2026-11-26T17:01:03.047Z",
     "expiresAt": "2026-11-30T23:59:00.000Z",
     "source": "Official Discord (gift codes)"
+  },
+  {
+    "code": "HUGITOUT",
+    "reward": null,
+    "requirements": null,
+    "startsAt": "2026-12-03T15:17:31.997Z",
+    "expiresAt": "2026-12-07T23:59:00.000Z",
+    "source": "Official Discord (gift codes)"
   }
 ]

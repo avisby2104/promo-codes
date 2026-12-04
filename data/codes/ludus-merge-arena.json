@@ -62,5 +62,13 @@
     "startsAt": "2026-11-26T10:05:56.087Z",
     "expiresAt": "2026-12-03T09:00:00.000Z",
     "source": "Official Discord (#promo-codes)"
+  },
+  {
+    "code": "HELLHOUND",
+    "reward": null,
+    "requirements": null,
+    "startsAt": "2026-12-03T10:09:01.357Z",
+    "expiresAt": "2026-12-08T10:00:00.000Z",
+    "source": "Official Discord (#promo-codes)"
   }
 ]
