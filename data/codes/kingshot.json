@@ -54,5 +54,13 @@
     "startsAt": "2026-12-03T15:17:31.997Z",
     "expiresAt": "2026-12-07T23:59:00.000Z",
     "source": "Official Discord (gift codes)"
+  },
+  {
+    "code": "OFFICIAL12STORE10",
+    "reward": null,
+    "requirements": null,
+    "startsAt": "2026-12-10T17:41:43.239Z",
+    "expiresAt": null,
+    "source": "Official Discord (gift codes)"
   }
 ]

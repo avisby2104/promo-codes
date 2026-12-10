@@ -70,5 +70,13 @@
     "startsAt": "2026-12-03T10:09:01.357Z",
     "expiresAt": "2026-12-08T10:00:00.000Z",
     "source": "Official Discord (#promo-codes)"
+  },
+  {
+    "code": "PYROMANIA",
+    "reward": null,
+    "requirements": null,
+    "startsAt": "2026-12-10T10:08:55.998Z",
+    "expiresAt": "2026-12-19T09:00:00.000Z",
+    "source": "Official Discord (#promo-codes)"
   }
 ]
